@@ -1,0 +1,6 @@
+{
+  "name": "PTSNSU IEEE Conference",
+  "description": "Official conference website and API-ready portal for the IEEE International Conference at Pandit Shambhu Nath Shukla University, Shahdol, Madhya Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
